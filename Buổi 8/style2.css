@@ -1,19 +1,22 @@
-* { margin: 0; padding: 0; box-sizing: border-box; }
-
+* { 
+    margin: 0; 
+    padding: 0; 
+    box-sizing: border-box; 
+}
 body {
-  background: #0f172a;
-  display: flex;
-  justify-content: center;
-  padding: 60px 20px;
-  font-family: "Be Vietnam Pro", sans-serif;
+    background: #0f172a;
+    display: flex;
+    justify-content: center;
+    padding: 60px 20px;
+    font-family: "Be Vietnam Pro", sans-serif;
 }
 
 .box {
-  width: 360px;
-  background: #1e293b;
-  border-radius: 16px;
-  padding: 24px;
-  color: #fff;
+    width: 360px;
+    background: #1e293b;
+    border-radius: 16px;
+    padding: 24px;
+    color: #fff;
 }
 
 .box-title { 
@@ -26,38 +29,38 @@ body {
 }
 
 .list li {
-  position: relative;
-  padding: 14px 14px 14px 44px;
-  border-bottom: 1px solid #334155;
-  transition: all .3s;
-  animation: slideIn .5s ease both;
+    position: relative;
+    padding: 14px 14px 14px 44px;
+    border-bottom: 1px solid #334155;
+    transition: all 0.3s;
+    animation: slideIn 0.5s ease both;
 }
 
 .list li::before {
-  content: "✔️";
-  position: absolute;
-  left: 10px;
-  top: 50%;
-  transform: translateY(-50%);
-  width: 24px;
-  height: 24px;
-  line-height: 24px;
-  text-align: center;
-  border-radius: 50%;
-  background: #4dd0e1;
-  color: #0f172a;
-  font-size: 14px;
+    content: "✔️";
+    position: absolute;
+    left: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 24px;
+    height: 24px;
+    line-height: 24px;
+    text-align: center;
+    border-radius: 50%;
+    background: #4dd0e1;
+    color: #0f172a;
+    font-size: 14px;
 }
 
 .list li::after {
-  content: "";
-  position: absolute;
-  left: 0;
-  bottom: 0;
-  width: 0;
-  height: 2px;
-  background: #4dd0e1;
-  transition: width .3s;
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 0;
+    height: 2px;
+    background: #4dd0e1;
+    transition: width 0.3s;
 }
 
 .list li:hover::after { 
