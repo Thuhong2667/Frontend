@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BTVN Buổi 10 - Refactor code</title>
+</head>
+<body>
+  <pre id="output"></pre>
+
+  <script>
+    const order = {
+      customer: { name: 'Mai', city: 'Đà Nẵng' },
+      items: [
+        { name: 'Sổ', price: 30000, quantity: 2 },
+        { name: 'Bút', price: 10000, quantity: 3 },
+      ],
+      discount: 0.1,
+    };
+
+    const calcSubtotal = (items) =>
+      items.reduce((sum, { price, quantity }) => sum + price * quantity, 0);
+
+    const calcDiscountAmount = (subtotal, discount) => subtotal * discount;
+
+    function buildInvoice(order) {
+      const { customer: { name }, items, discount } = order;
+      const subtotal = calcSubtotal(items);
+      const discountAmount = calcDiscountAmount(subtotal, discount);
+      const total = subtotal - discountAmount;
+      return { name, subtotal, discountAmount, total };
+    }
+
+    function printInvoice({ name, subtotal, discountAmount, total }) {
+      const lines = [
+        `Khách hàng: ${name}`,
+        `Tổng trước giảm: ${subtotal}`,
+        `Tiền giảm: ${discountAmount}`,
+        `Tổng cuối: ${total}`,
+      ];
+      lines.forEach((line) => console.log(line));
+      document.getElementById('output').textContent = lines.join('\n');
+    }
+
+    printInvoice(buildInvoice(order));
+  </script>
+</body>
+</html>

@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+<script>
+/*if (true) {
+    var schoolName = "THPT Long Hải";
+    let studentName = "Hồng";
+    const studentAge = 18;  
+}
+console.log(schoolName);
+console.log(studentName);
+console.log(studentAge);
+*/
+function calculateTotalPrice(items) {
+    let total = 0;
+    for (const item of items) {
+    total += item.price * item.quantity;
+    }
+    return total;
+}
+const items = [
+    { price: 10000, quantity: 2 },
+    { price: 25000, quantity: 1 },
+];
+
+console.log(calculateTotalPrice(items)); 
+    </script>
+</body>
+</html>
